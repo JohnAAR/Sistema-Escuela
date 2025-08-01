@@ -1,0 +1,30 @@
+body {
+    background: linear-gradient(to right, #74b9ff, #81ecec);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+    background: #00b894;
+    color: #fff;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #0984e3;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #74b9ff;
+}
